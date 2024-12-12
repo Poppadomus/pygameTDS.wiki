@@ -10,7 +10,7 @@ This wiki provides detailed information about the game's components and how to m
 - [Upgrade System](./Upgrade-System)
 - [Constants & Configuration](./Constants)
 
-Home.md
+
 # Game Components
 
 ## Core Classes
