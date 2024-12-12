@@ -4,11 +4,6 @@
 This wiki provides detailed information about the game's components and how to modify them.
 
 ## Quick Links
-- [Game Components](./Game-Components)
-- [Weapons System](./Weapons-System)
-- [Enemy System](./Enemy-System)
-- [Upgrade System](./Upgrade-System)
-- [Constants & Configuration](./Constants)
 - [Pygame Functions](./Pygame-Functions)
 
 
