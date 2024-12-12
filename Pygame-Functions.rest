@@ -1,8 +1,6 @@
-<html>
-<body>
-<!--StartFragment-->
+
 Function | Description
--- | --
+
 pygame.init() | Initializes all Pygame modules
 pygame.quit() | Shuts down Pygame properly
 pygame.display.set_mode() | Creates the game window with specified dimensions
@@ -40,7 +38,3 @@ clock.tick() | Controls game speed/framerate
 clock.get_fps() | Gets current frames per second
 pygame.image.load().convert_alpha() | Loads image with transparency
 pygame.image.load().convert() | Loads image optimized for display
-
-<!--EndFragment-->
-</body>
-</html>
