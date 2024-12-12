@@ -9,6 +9,7 @@ This wiki provides detailed information about the game's components and how to m
 - [Enemy System](./Enemy-System)
 - [Upgrade System](./Upgrade-System)
 - [Constants & Configuration](./Constants)
+- [Pygame Functions](./Pygame-Functions)
 
 
 # Game Components
