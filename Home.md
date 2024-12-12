@@ -70,8 +70,7 @@ penetration: Number of enemies bullet can pass through
 ## Zombie Classes
 Each zombie class has unique health and speed values:
 ZombieClass.a = {'HEALTH': 50, 'SPEED': 1.0}
-ZombieClass.b = {'HEALTH': 66, 'SPEED': 1.1}
-# ... etc
+ZombieClass.b = {'HEALTH': 66, 'SPEED': 1.1}... etc
 
 Wave System
 Waves are managed by the manage_waves() function:
