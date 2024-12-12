@@ -25,15 +25,11 @@ Home.md
 ## How to Modify
 
 ### Adding New Player Features
-```python
 class Player(pygame.sprite.Sprite):
     def __init__(self, x, y):
         # Add new attributes here
         self.new_feature = value
 
-Game-Components.md
-
-```markdown:Weapons-System.md
 # Weapons System
 
 ## Weapon Categories
@@ -47,7 +43,7 @@ Game-Components.md
 - Launchers
 
 ## Adding New Weapons
-```python
+
 new_weapon = Weapon(
     name="New Weapon",
     projectile_speed=20,
@@ -69,12 +65,10 @@ ammo: Magazine capacity
 reload_time: Milliseconds to reload
 penetration: Number of enemies bullet can pass through
 
-```markdown:Enemy-System.md
 # Enemy System
 
 ## Zombie Classes
 Each zombie class has unique health and speed values:
-```python
 ZombieClass.a = {'HEALTH': 50, 'SPEED': 1.0}
 ZombieClass.b = {'HEALTH': 66, 'SPEED': 1.1}
 # ... etc
@@ -90,9 +84,7 @@ Create new zombie class
 Add zombie image
 Update spawn system
 
-```markdown:Upgrade-System.md
 # Upgrade System
-
 ## Available Upgrades
 - HP +20%
 - Bullet Speed +10%
@@ -109,9 +101,7 @@ Update spawn system
 2. Implement in `apply_upgrade()` function
 
 # Game Constants
-
 ## Core Settings
-```python
 constants = {
     'WIDTH': 1920,
     'HEIGHT': 1080,
@@ -121,7 +111,6 @@ constants = {
     # ... etc
 }
 
-Constants.md
 Modifying Constants
 Edit values in constants dictionary
 Adjust game balance through these settings
