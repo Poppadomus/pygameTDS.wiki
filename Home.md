@@ -1,5 +1,6 @@
 # pygame Top-down Shooter Game Engine Wiki
 
+
 This wiki provides detailed information about the game's components and how to modify them.
 
 ## Quick Links
@@ -9,6 +10,7 @@ This wiki provides detailed information about the game's components and how to m
 - [Upgrade System](./Upgrade-System)
 - [Constants & Configuration](./Constants)
 
+Home.md
 # Game Components
 
 ## Core Classes
@@ -29,6 +31,9 @@ class Player(pygame.sprite.Sprite):
         # Add new attributes here
         self.new_feature = value
 
+Game-Components.md
+
+```markdown:Weapons-System.md
 # Weapons System
 
 ## Weapon Categories
@@ -85,7 +90,7 @@ Create new zombie class
 Add zombie image
 Update spawn system
 
-
+```markdown:Upgrade-System.md
 # Upgrade System
 
 ## Available Upgrades
@@ -116,8 +121,8 @@ constants = {
     # ... etc
 }
 
-
-**Modifying Constants**
+Constants.md
+Modifying Constants
 Edit values in constants dictionary
 Adjust game balance through these settings
 Color schemes can be modified here
